@@ -1,4 +1,4 @@
-# * Functional Requirements
+# Functional Requirements
 
 | ID | Requirement | Priority | Comment |
 | --- | ---         | ---      | ---     |
