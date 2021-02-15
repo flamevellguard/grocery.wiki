@@ -12,3 +12,4 @@
 | 8 | The app should verify user information | High     | none     |
 | 9 | The app should be able to show current promotions | Med     | none  |  
 | 10 | The app should allow users to leave reviews on products | High     | none     |
+| 11 | The app should remember user history | Med     | none     |
