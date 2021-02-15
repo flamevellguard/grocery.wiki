@@ -1,4 +1,4 @@
-# Welcome to the grocery wiki!
+# Project Documentation for the Grocery App
 
 [Functional Requirements Document](https://github.com/flamevellguard/grocery/wiki/Functional-Requirements)
 
