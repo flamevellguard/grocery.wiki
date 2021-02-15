@@ -1,7 +1,6 @@
 * Functional Requirements
 | ID | Requirement | Priority | Comment |
 | --- | ---         | ---      | ---     |
-
 | 1 | A user should be able to shop for groceries | High     | none     |
 | 2 | A user should be able to browse for availability | High     | none     |
 | 3 | A user should be able to know the prices of each item | High     | none     |
