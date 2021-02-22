@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/flamevellguard/grocery/main/images/grocery-use-case-2.png)
