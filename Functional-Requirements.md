@@ -22,5 +22,8 @@
 | 19 | A user should be able to pay with debit | High     | none     |
 | 20 | A user should be able to pay with credit | High     | none     |
 | 21 | A minor user should have to verify age through the cashier | High     | none     |
+| 22 | A user should be able to Register | High   | none     |
+| 23 | A user should be able to Login | High   | none     |
+| 24 | A user should be able to Logout | High   | none     |
 
 
